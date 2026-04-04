@@ -1,0 +1,7 @@
+mvn clean install -DskipTests : build ko test
+mvn clean install             : build có test
+mvn spring-boot:run           : chạy
+
+http://localhost:8080/swagger-ui.html : TestAPI sẵn trên Browse
+
+taskkill /F /IM java.exe : Dùng để tắt server khi đang chạy
